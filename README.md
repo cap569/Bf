@@ -1,2 +1,0 @@
-# Bf
-bf script
